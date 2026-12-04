@@ -101,6 +101,7 @@ skills/
 | **security** | Create security architecture diagrams using PlantUML syntax with identity, encryption, firewall, and compliance stencil icons | `/security` |
 | **uml** | Create UML diagrams using PlantUML syntax | `/uml` |
 | **vega** | Create data-driven charts with Vega-Lite (declarative) and Vega (programmatic) | `/vega` |
+| **orca-cli** | 操作 Orca 工作区、终端、自动化与内置浏览器（orca CLI） | `/orca-cli` 或描述任务 |
 
 ### 🤖 自动化与管理
 
@@ -206,9 +207,9 @@ mklink /J "C:\Users\Administrator\.claude\skills\技能名" "C:\Users\Administra
 
 ## 📜 技能总数
 
-**当前技能数量：106**
+**当前技能数量：107**
 
-> 最后更新：2026-10-25
+> 最后更新：2026-12-04
 > 维护者：@dqtx760
 
 
