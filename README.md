@@ -102,6 +102,7 @@ skills/
 | **uml** | Create UML diagrams using PlantUML syntax | `/uml` |
 | **vega** | Create data-driven charts with Vega-Lite (declarative) and Vega (programmatic) | `/vega` |
 | **orca-cli** | 操作 Orca 工作区、终端、自动化与内置浏览器（orca CLI） | `/orca-cli` 或描述任务 |
+| **dinggao-ui** | 设计师定稿 UI 与 12 件零依赖单文件 60fps 交互动效 HTML 组件库 | `/dinggao-ui` |
 
 ### 🤖 自动化与管理
 
@@ -207,9 +208,9 @@ mklink /J "C:\Users\Administrator\.claude\skills\技能名" "C:\Users\Administra
 
 ## 📜 技能总数
 
-**当前技能数量：107**
+**当前技能数量：108**
 
-> 最后更新：2026-12-04
+> 最后更新：2026-12-09
 > 维护者：@dqtx760
 
 
