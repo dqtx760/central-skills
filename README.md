@@ -86,7 +86,6 @@ skills/
 | **gsap** | GSAP动画参考（HyperFrames�?| `/gsap` |
 | **impeccable** | 前端UI设计/重构/打磨 | `/impeccable` |
 | **remotion-to-hyperframes** | Remotion项目迁移 | `/remotion-to-hyperframes` |
-| **network** | Create network topology diagrams using PlantUML syntax with mxgraph device icons (Cisco, Citrix, etc.) | `/network` |
 | **orca-cli** | 操作 Orca 工作区、终端、自动化与内置浏览器（orca CLI） | `/orca-cli` 或描述任务 |
 
 ### 🤖 自动化与管理
@@ -193,7 +192,7 @@ mklink /J "C:\Users\Administrator\.claude\skills\技能名" "C:\Users\Administra
 
 ## 📜 技能总数
 
-**当前技能数量：93**
+**当前技能数量：92**
 
 > 最后更新：2026-12-11
 > 维护者：@dqtx760
