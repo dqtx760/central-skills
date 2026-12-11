@@ -86,14 +86,7 @@ skills/
 | **gsap** | GSAP动画参考（HyperFrames�?| `/gsap` |
 | **impeccable** | 前端UI设计/重构/打磨 | `/impeccable` |
 | **remotion-to-hyperframes** | Remotion项目迁移 | `/remotion-to-hyperframes` |
-| **architecture** | Create layered system architecture diagrams using HTML/CSS templates with color-coded tiers and grid layouts | `/architecture` |
-| **infocard** | Create editorial-style information cards using HTML/CSS in Markdown | `/infocard` |
-| **infographic** | Create template-based infographics with space-separated key-value syntax (NOT YAML) | `/infographic` |
-| **iot** | Create IoT architecture diagrams using PlantUML syntax with device and sensor stencil icons | `/iot` |
-| **mindmap** | Create hierarchical mind maps using PlantUML @startmindmap syntax | `/mindmap` |
 | **network** | Create network topology diagrams using PlantUML syntax with mxgraph device icons (Cisco, Citrix, etc.) | `/network` |
-| **security** | Create security architecture diagrams using PlantUML syntax with identity, encryption, firewall, and compliance stencil icons | `/security` |
-| **uml** | Create UML diagrams using PlantUML syntax | `/uml` |
 | **orca-cli** | 操作 Orca 工作区、终端、自动化与内置浏览器（orca CLI） | `/orca-cli` 或描述任务 |
 
 ### 🤖 自动化与管理
@@ -200,7 +193,7 @@ mklink /J "C:\Users\Administrator\.claude\skills\技能名" "C:\Users\Administra
 
 ## 📜 技能总数
 
-**当前技能数量：100**
+**当前技能数量：93**
 
 > 最后更新：2026-12-11
 > 维护者：@dqtx760
