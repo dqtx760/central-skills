@@ -87,6 +87,9 @@ skills/
 | **impeccable** | 前端UI设计/重构/打磨 | `/impeccable` |
 | **remotion-to-hyperframes** | Remotion项目迁移 | `/remotion-to-hyperframes` |
 | **orca-cli** | 操作 Orca 工作区、终端、自动化与内置浏览器（orca CLI） | `/orca-cli` 或描述任务 |
+| **deep-research** | Google Gemini 官方深度调研技能，并行启动子 Agent 查一手资料并输出带出处报告 | `/deep-research` |
+| **gemini-frontend-design** | Google Gemini 官方前端设计技能，管版式配色动效与整页视觉验收 | `/gemini-frontend-design` |
+| **nano-banana-parallax** | 结合 Gemini Nano Banana 3 透明图层构建 4K 滚动驱动 2.5D 视差叙事网站 | `/nano-banana-parallax` |
 
 ### 🤖 自动化与管理
 
@@ -192,9 +195,9 @@ mklink /J "C:\Users\Administrator\.claude\skills\技能名" "C:\Users\Administra
 
 ## 📜 技能总数
 
-**当前技能数量：92**
+**当前技能数量：95**
 
-> 最后更新：2026-12-11
+> 最后更新：2026-12-12
 > 维护者：@dqtx760
 
 
